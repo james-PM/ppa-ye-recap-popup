@@ -1,0 +1,36 @@
+{
+  "updated": [
+    "2026-12-18"
+  ],
+  "courses_updated": [
+    "2026-12-18"
+  ],
+  "rows": 353702,
+  "keys": 353702,
+  "courses": 164,
+  "mix": {
+    "第6層 Plus先 wrapped+plus": 144536,
+    "第6層 top+plus": 71827,
+    "第6層 wrapped+plus": 71744,
+    "第2層 bundle+plus": 38100,
+    "第4層 Plus先 wrapped+xp": 9168,
+    "第3層 Plus先 wrapped+plus": 8702,
+    "第2層 bundle+xp": 2797,
+    "第1層 loyal+plus": 2796,
+    "（按過 ✕ 冷卻中）": 1249,
+    "第4層 Plus先 curation+xp": 875,
+    "第3層 Plus先 curation+plus": 679,
+    "第2層 bundle+-": 603,
+    "第6層 top+-": 534,
+    "第6層 wrapped+-": 529,
+    "第1層 loyal+xp": 217,
+    "第6層 curation+-": 169,
+    "第1層 loyal+-": 151,
+    "第6層 Plus先 curation+plus": 140,
+    "第6層 curation+plus": 135
+  },
+  "shard_bytes_avg": 8735,
+  "shard_bytes_max": 12181,
+  "warnings": {},
+  "ends": "2027-01-11"
+}
